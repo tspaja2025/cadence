@@ -112,7 +112,6 @@ export function CardDrawer() {
                 </div>
               </div>
 
-              {/* Notes */}
               <div className="flex flex-col gap-gutter-sm">
                 <div className="flex items-center justify-between">
                   <span className="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">
@@ -150,7 +149,6 @@ export function CardDrawer() {
                 )}
               </div>
 
-              {/* Checklist */}
               <div className="flex flex-col gap-gutter-sm">
                 <div className="flex items-center justify-between">
                   <span className="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">

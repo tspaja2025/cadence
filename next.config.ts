@@ -17,12 +17,12 @@ const nextConfig: NextConfig = {
       },
     },
   },
-  output: "export",
-  basePath: "/kanban-project-manager",
-  images: {
-    unoptimized: true,
-  },
-  trailingSlash: true,
+  // output: "export",
+  // basePath: "/kanban-project-manager",
+  // images: {
+  //   unoptimized: true,
+  // },
+  // trailingSlash: true,
 };
 
 export default nextConfig;

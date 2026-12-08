@@ -5,3 +5,5 @@
 * Hide/show board sidebar
 * Login / Register views
 * Various settings.
+
+Fork or git clone the project to test

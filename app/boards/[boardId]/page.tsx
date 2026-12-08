@@ -350,7 +350,7 @@ export default function BoardPage() {
                         {hasChecklist ? (
                           <span className="inline-flex items-center gap-gutter-xs font-mono text-mono-sm tabular-nums">
                             <CheckSquare
-                              className="w-[15px] h-[15px]"
+                              className="w-3.75 h-3.75"
                               aria-hidden="true"
                             />
                             <span>
